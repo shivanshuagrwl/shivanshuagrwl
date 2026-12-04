@@ -31,7 +31,7 @@ I chose **films, stories, and tech**, and somehow ended up building both. Python
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[SentryX](https://github.com/ShivanshuAgarwal/SentryX)** | Programmable firewall that filters packets in kernel space at the network driver, with live rule updates and cross-platform installers | eBPF/XDP, Go, CI/CD |
+| **[SentryX](https://github.com/shivanshuagrwl/SentryX)** | Programmable firewall that filters packets in kernel space at the network driver, with live rule updates and cross-platform installers | eBPF/XDP, Go, CI/CD |
 | **[Manju Enterprises](https://manjuent.vercel.app)** | Custom billing and point-of-sale app built around real business needs | JavaScript, Full-stack |
 | **[KFS Website & Social Strand](https://kiitfilmsociety.in)** | Official society site with profiles, posts and event registration | HTML, CSS, JavaScript |
 
