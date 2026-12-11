@@ -1,8 +1,6 @@
 
 <div align="center">
 
-<img src="assets/banner.svg" alt="Shivanshu Agarwal banner" width="100%"/>
-
 <br/>
 
 <img src="assets/avatar.jpg" alt="Shivanshu Agarwal" width="150"/>
