@@ -16,7 +16,7 @@
 
 I chose **films, stories, and tech**, and somehow ended up building both. Python made me fall in love with code, and I've been hooked ever since.
 
-- <img src="assets/icons/film.svg" width="20" height="20" align="top" alt=""/> Vice President at <a href="https://kiitfilmsociety.in/>"**KIIT Film Society**</a>, a 300+ member student society
+- <img src="assets/icons/film.svg" width="20" height="20" align="top" alt=""/> Vice President at <a href="https://kiitfilmsociety.in/">**KIIT Film Society**</a>, a 300+ member student society
 - <img src="assets/icons/shield.svg" width="20" height="20" align="top" alt=""/> Built **SentryX**, a kernel-level firewall using eBPF/XDP and Go
 - <img src="assets/icons/receipt.svg" width="20" height="20" align="top" alt=""/> Shipped a billing & POS app for a real business
 - <img src="assets/icons/globe.svg" width="20" height="20" align="top" alt=""/> Built and maintain the KFS website and its members-only community platform
